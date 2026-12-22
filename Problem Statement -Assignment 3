@@ -1,0 +1,12 @@
+Project Name: Sign Language Detection and Translation Android Application
+
+Project Link:https://github.com/AishRRajput/Sign-Language-Detection.git
+
+Technologies Used: Kotlin, Android Studio, Machine Learning, Random Forest and Decision Tree.
+
+Why was this project challenging?
+-One of the main challenges was working on sign language recognition and understanding how to identify different signs correctly using machine learning.
+-Training and working with Random Forest and Decision Tree algorithms required understanding the dataset, processing the data and evaluating the model's accuracy.
+-Another challenge was integrating the trained machine learning model into the Android application so that the application could detect signs and provide the corresponding output.
+
+Project Achievement: The project achieved 94% accuracy using machine learning and was published in IJCSP in May 2025.
