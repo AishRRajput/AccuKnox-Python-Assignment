@@ -1,0 +1,32 @@
+Topic	Rating
+LLM	B
+Deep Learning	B
+Artificial Intelligence	B
+Machine Learning	B
+B – I have learned the basics of these topics and can work on related coding tasks with some guidance and supervision.
+2. What are the key architectural components to create a chatbot based on LLM? Explain the approach at a high level.
+A high-level LLM chatbot consists of a frontend, backend, LLM, context management and database.
+
+The frontend is where the user interacts with the chatbot. It allows the user to enter a question and see the response. When the user sends a message, it goes to the backend, which receives the request and handles the communication with the LLM.
+
+The LLM takes the user's question as a prompt and generates an appropriate response. Context management is also important because it helps the chatbot remember previous messages and maintain the flow of the conversation.
+
+A database can be used to store user details and chat history so that the information can be accessed later. Once the LLM generates the answer, the backend sends it back to the frontend, where the user can see the response.
+3. Please explain vector databases. If you were to select a vector database for a hypothetical problem, which one would you choose and why?
+A vector database is used to store and search data in the form of vectors. These vectors are called embeddings, which are numerical representations of information such as text, images and other types of data.
+
+The main purpose of a vector database is to find information that is similar in meaning rather than only matching exact words. For example, even if a user searches using different words, the database can find related information using similarity search. Some commonly used similarity measures are cosine similarity, dot product and Euclidean distance.
+
+Hypothetical Problem – E-commerce Product Search Assistant
+
+Suppose I want to build an e-commerce product search assistant where users can search for products using text or images. For example, a user can search for running shoes by describing what they want or by uploading a picture.
+
+For this problem, I would choose Qdrant as the vector database.
+
+The reasons for choosing Qdrant are:
+1. It supports similarity search, which helps find products related to the user's search even when the exact words are different.
+2. It supports metadata filtering, so products can be filtered by price, category, seller and availability.
+3. It supports hybrid search, which combines vector search with keyword search to get more relevant results.
+4. It provides efficient indexing and searching, which can be helpful when the product catalogue becomes larger.
+5. It offers flexible deployment options, including self-hosting and cloud deployment.
+I would choose Qdrant because it provides the features needed for this type of product search application and can help users find relevant products more easily.
